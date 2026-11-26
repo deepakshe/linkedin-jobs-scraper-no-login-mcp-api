@@ -1,0 +1,8 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": [
+    "deepakshe"
+  ],
+  "name": "linkedin-jobs-scraper-no-login-mcp-api",
+  "description": "Scrape live LinkedIn job postings without login, session cookies, or proxy burn. Extract job titles, hiring companies, salaries, locations, and descriptions."
+}
