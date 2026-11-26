@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.deepakshe/linkedin-jobs-scraper-no-login-mcp-api",
   "title": "LinkedIn Jobs Scraper (No Login Required) MCP Server",
-  "description": "Scrape live LinkedIn job postings without login, session cookies, or proxy burn. Extract job titles, hiring companies, salaries, locations, and descriptions.",
+  "description": "Scrape live LinkedIn job postings without login, cookies, or proxies via MCP & Apify.",
   "version": "1.0.0",
   "websiteUrl": "https://apify.com/deepaksheoran172/linkedin-jobs-scraper-no-login",
   "repository": {
@@ -14,7 +14,7 @@
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "@apify/actors-mcp-server",
-      "version": "latest",
+      "version": "0.23.0",
       "runtimeHint": "npx",
       "transport": {
         "type": "stdio"
@@ -31,10 +31,8 @@
   ],
   "remotes": [
     {
-      "transport": {
-        "type": "streamable-http",
-        "url": "https://mcp.apify.com/?tools=deepaksheoran172/linkedin-jobs-scraper-no-login"
-      }
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=deepaksheoran172/linkedin-jobs-scraper-no-login"
     }
   ]
 }
